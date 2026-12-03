@@ -43,7 +43,7 @@
 		"vitest": "^5.0.4"
 	},
 	"dependencies": {
-		"codejar": "^4.3.0",
+		"codejar": "^5.0.0",
 		"fast-xml-parser": "^5.12.1",
 		"mustache": "^4.2.0",
 		"prismjs": "^1.30.0"
